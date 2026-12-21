@@ -81,16 +81,19 @@ I'm a **BCA graduate (Calicut University)** who trained in **Cloud & DevOps Engi
 
 ---
 
-## 📈 GitHub Stats
+## 🧭 How I Work
 
-<div align="center">
+```text
+ Code ──▶ Build ──▶ Test ──▶ Package ──▶ Deploy ──▶ Monitor
+  Git     Jenkins   Linting   Docker /    Terraform   Prometheus
+          Actions   & checks  Packer AMI  + Ansible   + Grafana
+```
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=joelpaul18&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joelpaul18&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=joelpaul18&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub streak" />
-
-</div>
+- 🏗️ **Infrastructure as Code first**: if I built it by clicking, I rebuild it with Terraform
+- 🔁 **Idempotent automation**: Ansible playbooks that are safe to re-run, with health checks and rollback paths
+- 🔵🟢 **Zero-downtime releases**: blue/green deployments behind an ALB
+- 📊 **If it isn't monitored, it isn't done**: CloudWatch, Prometheus and Grafana from day one
+- 📝 **Documented and reproducible**: every project has a README another engineer can follow
 
 ---
 
