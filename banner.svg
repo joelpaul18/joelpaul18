@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Joel Paul - Cloud and DevOps Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f2027"/>
+      <stop offset="50%" stop-color="#203a43"/>
+      <stop offset="100%" stop-color="#2c5364"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <rect width="1200" height="260" fill="url(#grid)"/>
+
+  <!-- blue / green deployment motif -->
+  <g opacity="0.9">
+    <rect x="930" y="62" width="90" height="56" rx="10" fill="#38bdf8" fill-opacity="0.18" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="1040" y="62" width="90" height="56" rx="10" fill="#22c55e" fill-opacity="0.18" stroke="#22c55e" stroke-width="2"/>
+    <text x="975" y="96" font-family="Fira Code, Consolas, monospace" font-size="16" fill="#38bdf8" text-anchor="middle">blue</text>
+    <text x="1085" y="96" font-family="Fira Code, Consolas, monospace" font-size="16" fill="#22c55e" text-anchor="middle">green</text>
+    <path d="M1020 90H1040" stroke="#ffffff" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="3 3"/>
+    <rect x="930" y="140" width="200" height="40" rx="10" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.25"/>
+    <text x="1030" y="166" font-family="Fira Code, Consolas, monospace" font-size="15" fill="#e2e8f0" text-anchor="middle">ALB  →  ASG</text>
+  </g>
+
+  <!-- text -->
+  <text x="70" y="115" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="70" font-weight="700" fill="#ffffff">Joel Paul</text>
+  <rect x="72" y="132" width="150" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="72" y="175" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#cbd5e1">Cloud &amp; DevOps Engineer</text>
+  <text x="72" y="212" font-family="Fira Code, Consolas, monospace" font-size="17" fill="#38bdf8">AWS  ·  Terraform  ·  Ansible  ·  Docker  ·  Jenkins</text>
+</svg>

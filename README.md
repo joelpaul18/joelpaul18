@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Joel%20Paul&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer&descSize=22&descAlignY=60" width="100%" alt="Joel Paul banner" />
+<img src="banner.svg" width="100%" alt="Joel Paul - Cloud &amp; DevOps Engineer" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+automated+AWS+infrastructure;Terraform+%7C+Ansible+%7C+Docker+%7C+Jenkins;Blue%2FGreen+deployments+%26+CI%2FCD+pipelines;Based+in+Kochi%2C+Kerala+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing animation" />
